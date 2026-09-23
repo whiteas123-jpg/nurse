@@ -1,0 +1,28 @@
+# 원본 자료는 개인 PC + 클라우드에 보관 (RULES.md 2장)
+*.pdf
+*.ppt
+*.pptx
+*.hwp
+*.hwpx
+*.doc
+*.docx
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp3
+*.m4a
+*.wav
+*.mp4
+
+# 개인 기록은 각자 비공개 저장소에 (RULES.md 2장)
+personal/
+private/
+
+# 계정 정보 (RULES.md 3장)
+.env
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
