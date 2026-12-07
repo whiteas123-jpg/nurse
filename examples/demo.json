@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "synthetic-demo",
+  "course": "합성 예제",
+  "week": "주차미확인",
+  "lecture": "기능 시연",
+  "checkQuestionIds": [
+    "demo-number",
+    "demo-letter"
+  ],
+  "questions": [
+    {
+      "id": "demo-number",
+      "revision": 1,
+      "stem": "[기능 시연] 숫자 2와 같은 항목을 고르세요.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "질문에서 지정한 숫자는 2입니다."
+    },
+    {
+      "id": "demo-letter",
+      "revision": 1,
+      "stem": "[기능 시연] 문자 C와 같은 항목을 고르세요.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correctIndex": 2,
+      "explanation": "질문에서 지정한 문자는 C입니다."
+    },
+    {
+      "id": "demo-shape",
+      "revision": 1,
+      "stem": "[기능 시연] 이름이 ‘원’인 항목을 고르세요.",
+      "options": [
+        "삼각형",
+        "사각형",
+        "오각형",
+        "원",
+        "별"
+      ],
+      "correctIndex": 3,
+      "explanation": "질문에서 지정한 이름은 원입니다."
+    }
+  ]
+}

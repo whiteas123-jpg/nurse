@@ -1,28 +1,21 @@
-# 원본 자료는 개인 PC + 클라우드에 보관 (RULES.md 2장)
-*.pdf
-*.ppt
-*.pptx
-*.hwp
-*.hwpx
-*.doc
-*.docx
-*.jpg
-*.jpeg
-*.png
-*.heic
-*.mp3
-*.m4a
-*.wav
-*.mp4
-
-# 개인 기록은 각자 비공개 저장소에 (RULES.md 2장)
-personal/
-private/
-
-# 계정 정보 (RULES.md 3장)
-.env
-*.key
-
-# OS
-.DS_Store
-Thumbs.db
+# Default deny: only reviewed release files are allowed.
+/*
+!/.gitignore
+!/README.md
+!/package.json
+!/study-app/
+/study-app/*
+!/study-app/server.js
+!/study-app/lib.js
+!/study-app/public/
+/study-app/public/*
+!/study-app/public/index.html
+!/study-app/public/app.js
+!/study-app/public/styles.css
+!/examples/
+/examples/*
+!/examples/demo.json
+# Runtime data, credentials and documents remain excluded; never force-add them.
+!/RULES.md
+!/CHANGELOG.md
+!/LICENSE

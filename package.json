@@ -1,0 +1,12 @@
+{
+  "name": "nurse-local-study",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local confidence-aware quiz demo with synthetic examples",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node study-app/server.js"
+  }
+}
